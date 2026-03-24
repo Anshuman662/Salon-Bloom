@@ -15,14 +15,14 @@ const SERVICES = [
     title: "Coloring & Highlights",
     description: "Balayage, global color, subtle highlights, or root touch-ups using premium, hair-safe products.",
     icon: Droplet,
-    image: "https://images.unsplash.com/photo-1600948836101-f9ffda59d250?q=80&w=2036&auto=format&fit=crop"
+    image: `${import.meta.env.BASE_URL}images/hair-colors.png`
   },
   {
     id: 3,
     title: "Hair Treatments",
     description: "Revitalize your locks with keratin, smoothing, hair spa, and deep conditioning therapies.",
     icon: Sparkles,
-    image: "https://images.unsplash.com/photo-1595476108010-b4d1f10d5e43?q=80&w=1974&auto=format&fit=crop"
+    image: `${import.meta.env.BASE_URL}images/salon-reception.jpg`
   },
   {
     id: 4,

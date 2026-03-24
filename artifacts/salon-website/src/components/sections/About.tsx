@@ -63,7 +63,7 @@ export function About() {
           >
             <div className="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl relative z-10">
               <img 
-                src={`${import.meta.env.BASE_URL}images/about-salon.png`}
+                src={`${import.meta.env.BASE_URL}images/salon-interior.jpg`}
                 alt="Noi Tre Salon Interior" 
                 className="w-full h-full object-cover"
               />
