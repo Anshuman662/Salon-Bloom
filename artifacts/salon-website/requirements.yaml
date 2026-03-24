@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For elegant page transitions and scroll animations fitting a luxury brand"
+  "clsx": "For conditional class joining"
+  "tailwind-merge": "For merging tailwind classes seamlessly"
+
+images:
+  - path: "artifacts/salon-website/public/images/hero-bg.png"
+    description: "Soft, abstract luxury gradient background in warm cream, champagne, and dusty rose tones, elegant and clean, no text, suitable for a premium beauty salon website hero section"
+    aspect_ratio: "16:9"
+  - path: "artifacts/salon-website/public/images/about-salon.png"
+    description: "Interior of a premium, luxury hair and beauty salon, soft warm lighting, neutral cream and blush tones, elegant mirrors and chairs, clean and modern aesthetic, professional photography"
+    aspect_ratio: "4:3"
+
+notes:
+  - Single page application, relying on smooth scrolling to anchor tags
+  - WhatsApp booking link is hardcoded to the provided business number
