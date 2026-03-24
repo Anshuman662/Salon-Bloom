@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Phone, Clock, Store } from "lucide-react";
+import { MapPin, Phone, Clock } from "lucide-react";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export function Contact() {
@@ -70,30 +70,24 @@ export function Contact() {
             </div>
           </motion.div>
 
-          {/* Image / Map Placeholder */}
+          {/* Google Maps Embed */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="h-full min-h-[400px] w-full bg-muted rounded-2xl overflow-hidden relative group border border-border shadow-sm"
+            className="h-full min-h-[450px] w-full rounded-2xl overflow-hidden border border-border shadow-sm"
           >
-            {/* abstract map replacement using an elegant image since embedding interactive maps requires keys */}
-            {/* landing page contact premium salon storefront exterior or waiting area */}
-            <img 
-              src="https://pixabay.com/get/g1e387b4a3d69dc65440e37bd397c55f957dd5dff08f1cff222b3d10948a4d23e271fef7a478148d6d36eed28e12b02609f487bb2201917261edc0faadc8a8b8c_1280.jpg" 
-              alt="Salon Location" 
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+            <iframe
+              title="Noi Tre Unisex Salon Location"
+              src="https://maps.google.com/maps?q=Noi+Tre+Unisex+Salon,+D-2+Block,+Sector+6,+Pushp+Vihar,+Saket,+New+Delhi&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style={{ border: 0, minHeight: "450px" }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
             />
-            <div className="absolute inset-0 bg-black/20" />
-            
-            <div className="absolute bottom-6 left-6 right-6 glass p-6 rounded-xl flex items-center justify-between">
-              <div>
-                <h4 className="font-display text-xl font-semibold text-foreground">Noi Tre</h4>
-                <p className="text-sm text-muted-foreground">Pushp Vihar, Saket</p>
-              </div>
-              <Store className="text-primary w-8 h-8 opacity-50" />
-            </div>
           </motion.div>
 
         </div>
